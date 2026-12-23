@@ -2,7 +2,7 @@
 
 **A lightweight, portable Windows tool for customizing folder, drive, shortcut, and file-type icons — completely offline.**
 
-![0x.icon Preview]
+
 <img width="1140" height="1122" alt="0x icon" src="https://github.com/user-attachments/assets/0587f7cb-e060-45d6-9a99-2e61bb184186" />
 
 ## Features
