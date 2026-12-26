@@ -3,7 +3,8 @@
 **A lightweight, portable Windows tool for customizing folder, drive, shortcut, and file-type icons — completely offline.**
 
 
-<img width="1140" height="1122" alt="0x icon" src="https://github.com/user-attachments/assets/0587f7cb-e060-45d6-9a99-2e61bb184186" />
+<img width="1140" height="1122" alt="0x icon" src="https://github.com/user-attachments/assets/57e27a99-0cca-4e56-9c74-7d5398a94444" />
+
 
 ## Features
 
@@ -30,6 +31,10 @@
   - No installer, no admin rights required (per-user changes only), and runs completely offline.
   - Compact frameless UI with **Auto / Light / Dark** themes.
   - **Convenient Drag & Drop:** Drop a folder, drive, or shortcut onto the `File Type` tab to switch to `Folder`; drop a supported file onto `Folder name` to switch to `File Type`; drop any file onto `Output directory` to use its parent folder.
+
+<img width="1140" height="830" alt="icons" src="https://github.com/user-attachments/assets/f5ef5fbc-874f-4dbf-b71c-318915ef5cc2" />
+*Note: Sample artworks shown above are not bundled with the app — use any image or icon to create your own.*
+
 
 ## Usage
 
